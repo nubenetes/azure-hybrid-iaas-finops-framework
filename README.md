@@ -641,7 +641,7 @@ All episodes and technical shorts are hosted on the official YouTube channel [**
 #### 🎙️ Architectural Podcast & Long-Form Sessions (3 Episodes)
 | Format | Title / Episode | Focus / Core Engineering Domain | Language | Duration | Direct YouTube Link |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| 🎙️ **Podcast** | [**Podcast: Azure FinOps Hacks to Save Millions**](https://www.youtube.com/watch?v=abjOMDIbWhQ) | **Enterprise Masterclass (50 min)**: End-to-end FinOps blueprint, $173k to $39k transformation, core masking, storage decoupling, and break-even math | 🇬🇧 English *(CC 20+)* | `49:20` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=abjOMDIbWhQ) |
+| 🎙️ **Podcast** | [**Podcast: Azure FinOps Hacks to Save Millions**](https://www.youtube.com/watch?v=M9kpx1CLpJk) | **Enterprise Masterclass (50 min)**: End-to-end FinOps blueprint, $173k to $39k transformation, core masking, storage decoupling, and break-even math | 🇬🇧 English *(CC 20+)* | `49:20` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=M9kpx1CLpJk) |
 | 🎙️ **Podcast** | [**Podcast: Recorta un 77% tu factura de Azure**](https://www.youtube.com/watch?v=gZmDtGMLoRA) | **Caso Práctico FinOps**: Desglose paso a paso del caso de estudio, trampas de configuración por defecto, mitigación Stopped vs Deallocated y reducción del 77.4% | 🇪🇸 Spanish *(CC 20+)* | `17:20` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=gZmDtGMLoRA) |
 | 🎙️ **Podcast** | [**Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas**](https://www.youtube.com/watch?v=Kt2MyQlUXew) | **Comprehensive Masterclass**: Full architecture overview, AHUB, SQL Server CCC, ExpressRoute break-even, and AMA DCR | 🇪🇸 Spanish *(CC 20+)* | `21:24` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=Kt2MyQlUXew) |
 
@@ -793,7 +793,7 @@ All episodes and technical shorts are hosted on the official YouTube channel [**
 ### Section B: Architectural Masterclass Podcasts (3 Episodes)
 
 #### 1. Podcast: Azure FinOps Hacks to Save Millions (49:20)
-- 🔗 **Direct URL**: [https://www.youtube.com/watch?v=abjOMDIbWhQ](https://www.youtube.com/watch?v=abjOMDIbWhQ)
+- 🔗 **Direct URL**: [https://www.youtube.com/watch?v=M9kpx1CLpJk](https://www.youtube.com/watch?v=M9kpx1CLpJk)
 - ⏱️ **Duration**: 49:20 | 🌐 **Language**: 🇬🇧 English *(CC 20+)*
 - 🏷️ **Domain**: End-to-End Enterprise Architecture, SQL Core Masking, Decoupled Storage, Network Break-Even
 - 📝 **Technical Overview**:

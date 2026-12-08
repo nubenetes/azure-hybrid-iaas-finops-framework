@@ -21,7 +21,7 @@ All foundational pillars, mathematical models, and automation engines are accomp
 
 | Engineering Pillar / Focus | Format | Video / Episode | Language | Duration | Direct Link |
 | :--- | :---: | :--- | :---: | :---: | :--- |
-| **Comprehensive Architecture** | 🎙️ Podcast | [Podcast: Azure FinOps Hacks to Save Millions](https://www.youtube.com/watch?v=abjOMDIbWhQ) | 🇬🇧 English *(CC 20+)* | `49:20` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=abjOMDIbWhQ) |
+| **Comprehensive Architecture** | 🎙️ Podcast | [Podcast: Azure FinOps Hacks to Save Millions](https://www.youtube.com/watch?v=M9kpx1CLpJk) | 🇬🇧 English *(CC 20+)* | `49:20` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=M9kpx1CLpJk) |
 | **Comprehensive Architecture** | 🎙️ Podcast | [Podcast: Recorta un 77% tu factura de Azure](https://www.youtube.com/watch?v=gZmDtGMLoRA) | 🇪🇸 Spanish *(CC 20+)* | `17:20` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=gZmDtGMLoRA) |
 | **Comprehensive Architecture** | 🎙️ Podcast | [Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas](https://www.youtube.com/watch?v=Kt2MyQlUXew) | 🇪🇸 Spanish *(CC 20+)* | `21:24` | [▶️ Watch Podcast](https://www.youtube.com/watch?v=Kt2MyQlUXew) |
 | **Global Architecture Blueprint** | 📽️ Video Guide | [Azure FinOps Framework: Enterprise Hybrid IaaS Architecture Blueprint](https://www.youtube.com/watch?v=7xUIjosp28w) | 🇬🇧 English *(CC 20+)* | `8:37` | [▶️ Watch Video](https://www.youtube.com/watch?v=7xUIjosp28w) |

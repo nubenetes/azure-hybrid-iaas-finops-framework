@@ -4,7 +4,7 @@
 
 > 🎙️ **Multimedia Companion on YouTube**:
 > Listen to the comprehensive masterclasses:
-> - 🎙️ [**Podcast: Azure FinOps Hacks to Save Millions**](https://www.youtube.com/watch?v=abjOMDIbWhQ) (`49:20`, 🇬🇧 English CC 20+)
+> - 🎙️ [**Podcast: Azure FinOps Hacks to Save Millions**](https://www.youtube.com/watch?v=M9kpx1CLpJk) (`49:20`, 🇬🇧 English CC 20+)
 > - 🎙️ [**Podcast: Recorta un 77% tu factura de Azure**](https://www.youtube.com/watch?v=gZmDtGMLoRA) (`17:20`, 🇪🇸 Spanish CC 20+)
 > - 🎙️ [**Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas**](https://www.youtube.com/watch?v=Kt2MyQlUXew) (`21:24`, 🇪🇸 Spanish CC 20+)
 > Explore the complete technical video guides and shorts catalog on [**@nubenetes**](https://youtube.com/@nubenetes).
