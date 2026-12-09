@@ -4,8 +4,8 @@
 
 > 🎙️ **Sesión Audiovisual en YouTube**:
 > Escuche las sesiones completas en formato podcast:
-> - 🎙️ [**Podcast: Recorta un 77% tu factura de Azure**](https://www.youtube.com/watch?v=gZmDtGMLoRA) (`17:20`, 🇪🇸 Español CC 20+)
-> - 🎙️ [**Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas**](https://www.youtube.com/watch?v=Kt2MyQlUXew) (`21:24`, 🇪🇸 Español CC 20+)
+> - 🎙️ [**Podcast: Recorta un 77% tu factura de Azure**](https://www.youtube.com/watch?v=2U5_TeFImxs) (`17:20`, 🇪🇸 Español CC 20+)
+> - 🎙️ [**Podcast: Estrategias FinOps en Azure: Ahorro en Cómputo, SQL Server y Redes Híbridas**](https://www.youtube.com/watch?v=MdQ59TwA0dg) (`21:24`, 🇪🇸 Español CC 20+)
 > - 🎙️ [**Podcast: Azure FinOps Hacks to Save Millions**](https://www.youtube.com/watch?v=M9kpx1CLpJk) (`49:20`, 🇬🇧 English CC 20+)
 > Explore la serie de vídeos técnicos y shorts en [**@nubenetes**](https://youtube.com/@nubenetes).
 
